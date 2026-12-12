@@ -1,0 +1,41 @@
+# Simulation Notes
+
+## 1. Project Details
+Project: Digital Controller
+Internship: SWYNEX VLSI
+Task: 04 - Document Timing and Results
+
+## 2. Simulation Setup
+Input Dataset: practice-data.csv
+Data Reference: data-dictionary.csv
+Validation File: validation-template.csv
+Simulation Tool: To be updated
+
+## 3. Validation Test Cases
+
+### T01 - Normal Input
+Purpose: Verify normal controller operation.
+Expected Result: To be recorded.
+Observed Result: Pending simulation.
+Status: Pending.
+
+### T02 - Missing / Empty Input
+Purpose: Check missing input handling.
+Expected Result: To be recorded.
+Observed Result: Pending simulation.
+Status: Pending.
+
+### T03 - Constraint Violation
+Purpose: Check documented constraint handling.
+Expected Result: To be recorded.
+Observed Result: Pending simulation.
+Status: Pending.
+
+## 4. Waveform Observations
+To be updated after simulation.
+
+## 5. Simulation Results
+To be updated after validation.
+
+## 6. Conclusion
+Final observations will be documented after completing all simulation tests.

@@ -1,0 +1,39 @@
+# Timing Assumptions
+
+## 1. Project Overview
+Project: Digital Controller
+Internship: SWYNEX VLSI
+Task: 04 - Document Timing and Results
+
+## 2. Timing Parameters
+- Time unit: Not specified in input dataset.
+- Clock period: Not specified in input dataset.
+- Reset behavior: To be verified during simulation.
+- Enable behavior: To be verified during simulation.
+
+## 3. Input Timing
+- Reset is a control input.
+- Enable controls the operation.
+- input_a and input_b are data inputs.
+- Input values will be applied through
+  the simulation testbench.
+- Missing input values will be preserved.
+
+## 4. Output Timing
+- expected_output is the reference value.
+- Observed output will be compared
+  with the expected output.
+- Output behavior will be documented
+  using simulation results.
+
+## 5. Timing Limitations
+- No physical hardware timing signoff.
+- No clock specification is provided
+  in the supplied dataset.
+- Timing assumptions are for simulation only.
+- Actual observations will be updated
+  after simulation.
+
+## 6. Conclusion
+Timing behavior will be documented
+based on simulation observations.
